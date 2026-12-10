@@ -1,6 +1,6 @@
-first_name = "Hello"
-last_name = "World"
+first_name = "abdullah"
+last_name = "athamneh"
 
-z = first_name + " " +last_name 
+whole_name = first_name + " " +last_name 
 
-print(z)
+print(whole_name )
